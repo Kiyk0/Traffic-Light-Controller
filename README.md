@@ -65,10 +65,10 @@ The controller operates across 9 states:
 
 ### State Diagrams
 
-**Conceptual FSM Design**
+**Conceptual FSM Design**<br>
 ![Conceptual FSM Diagram](./Conceptual_FSM_Diagram.png)
 
-**Synthesized FSM View**
+**Synthesized FSM View**<br>
 ![Synthesized FSM Diagram](./Synthesized_FSM_Diagram.png)
 
 ---
